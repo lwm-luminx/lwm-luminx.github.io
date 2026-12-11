@@ -155,10 +155,10 @@
         <p class="hero-kicker">Love Wins Media &middot; MIT Licensed</p>
         <h1 id="hero-heading">Production components, <em>published in the open.</em></h1>
         <p class="hero-lede">
-          Libraries, Active Record &amp; PostgreSQL engines, on-device audio alignment tools, and local-first RAG infrastructure extracted from <a id="hero-audiencekit-link" href="https://audiencekit.com/">AudienceKit</a> and <a id="hero-garage-link" href="https://garagerag.app/">Garage RAG</a>. Every project here ships under the permissive MIT License with full technical documentation.
+          Libraries, Active Record &amp; PostgreSQL engines, on-device audio alignment tools, and local-first RAG infrastructure extracted from <a id="hero-audiencekit-link" href="https://audiencekit.com/">AudienceKit</a> and <a id="hero-garage-link" href="https://garagerag.app/">Garage RAG</a>. Every project we wrote ships under the permissive MIT License with full technical documentation, and the MongooseIM chat server fork we maintain stays under its upstream GPL-2.0 license.
         </p>
         <div class="hero-meta">
-          <span><strong>5</strong> MIT-licensed repositories</span>
+          <span><strong>5</strong> MIT-licensed repositories &middot; <strong>1</strong> maintained fork</span>
           <span><strong>Rust, Ruby &amp; Swift</strong> runtimes</span>
           <span>Published on <strong>crates.io, RubyGems &amp; Mac App Store</strong></span>
         </div>
@@ -169,11 +169,12 @@
       <div class="container">
         <div class="toolbar">
           <div class="filter-group" role="group" aria-label="Filter projects by technology">
-            <button type="button" class="filter-btn" id="filter-all" data-filter="all" aria-pressed="true">All (5)</button>
+            <button type="button" class="filter-btn" id="filter-all" data-filter="all" aria-pressed="true">All (6)</button>
             <button type="button" class="filter-btn" id="filter-rust" data-filter="rust" aria-pressed="false">Rust</button>
             <button type="button" class="filter-btn" id="filter-ruby" data-filter="ruby" aria-pressed="false">Ruby &amp; Active Record</button>
             <button type="button" class="filter-btn" id="filter-postgres" data-filter="postgres" aria-pressed="false">PostgreSQL</button>
             <button type="button" class="filter-btn" id="filter-ai" data-filter="ai" aria-pressed="false">Audio, RAG &amp; MCP</button>
+            <button type="button" class="filter-btn" id="filter-chat" data-filter="chat" aria-pressed="false">Chat &amp; XMPP</button>
           </div>
           <div class="search-wrap">
             <input type="search" class="search-input" id="project-search" placeholder="Filter by keyword (e.g. Cypher, ONNX)…" aria-label="Filter projects by keyword">
@@ -293,6 +294,28 @@
                 <a id="site-garage-rag" href="https://garagerag.app/">garagerag.app</a>
                 <a id="appstore-garage-rag" href="https://apps.apple.com/app/id6811306880">Mac App Store</a>
                 <a id="repo-garage-rag" href="https://github.com/lwm-luminx/garage-rag">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" id="card-mongooseim" data-tags="chat">
+            <div class="card-top">
+              <span class="card-stack">Erlang &middot; XMPP &middot; Fork of esl/MongooseIM</span>
+              <span class="card-license">GPL-2.0 (upstream)</span>
+            </div>
+            <h2><a id="title-link-mongooseim" href="https://github.com/lwm-luminx/MongooseIM/tree/audiencekit">MongooseIM (AudienceKit fork)</a></h2>
+            <p class="card-summary">The XMPP chat server behind AudienceKit: upstream MongooseIM 6.11 plus moderation, safety and archive extensions.</p>
+            <p class="card-detail">
+              Adds XEP-0421 occupant IDs, XEP-0425 moderated retraction, XEP-0317 hats, XEP-0424 retraction in MAM, XEP-0444 reactions, XEP-0377 spam reports, XEP-0486 room avatars, XEP-0492 notification settings, per-room retention and admin APIs for blocking lists and archive clean-up. Kept under MongooseIM&rsquo;s own license.
+            </p>
+            <div class="card-bottom">
+              <div class="install-box">
+                <code>git clone -b audiencekit https://github.com/lwm-luminx/MongooseIM.git</code>
+                <button type="button" class="copy-btn" id="copy-mongooseim" data-copy="git clone -b audiencekit https://github.com/lwm-luminx/MongooseIM.git">Copy</button>
+              </div>
+              <div class="card-links">
+                <a id="repo-mongooseim" href="https://github.com/lwm-luminx/MongooseIM/tree/audiencekit">GitHub</a>
+                <a id="upstream-mongooseim" href="https://github.com/esl/MongooseIM">Upstream</a>
+                <a id="docs-mongooseim" href="https://esl.github.io/MongooseDocs/latest/">MongooseIM docs</a>
               </div>
             </div>
           </article>
