@@ -1,0 +1,30 @@
+# Love Wins Media — Open Source & Documentation Hub
+
+> MIT-licensed open-source software from Love Wins Media, Inc. (https://lovewins.media), makers of AudienceKit (https://audiencekit.com) and Garage RAG (https://garagerag.app).
+
+- Open-source directory: https://lwm-luminx.github.io/
+- GitHub organization: https://github.com/lwm-luminx
+- AudienceKit open-source page: https://audiencekit.com/open-source/
+
+## MIT Open-Source Projects
+
+- [velvet-align](https://lwm-luminx.github.io/velvet-align/): Local syllable-by-syllable lyric forced alignment CLI and Rust crate (with C ABI) using ONNX Runtime on CPU (HTDemucs vocal separation + wav2vec2 CTC alignment).
+  - Source: https://github.com/lwm-luminx/velvet-align
+  - Package: https://crates.io/crates/velvet-align
+  - Rust API docs: https://docs.rs/velvet-align
+  - LLM summary: https://lwm-luminx.github.io/velvet-align/llms.txt
+- [diverse_shuffle](https://lwm-luminx.github.io/diverse_shuffle/): Deterministic, seeded playlist and item shuffle for Ruby (native Rust engine + identical pure-Ruby fallback) enforcing hard distance and attribute spacing rules via greedy, MMR, and DPP scoring.
+  - Source: https://github.com/lwm-luminx/diverse_shuffle
+  - Package: https://rubygems.org/gems/diverse_shuffle
+  - LLM summary: https://lwm-luminx.github.io/diverse_shuffle/llms.txt
+- [retcon](https://lwm-luminx.github.io/retcon/): VCS-style field-level version history, attributed changesets, reviewable proposals, conflict detection, targeted actor reverts, and redaction for Active Record on PostgreSQL.
+  - Source: https://github.com/lwm-luminx/retcon
+  - Package: https://rubygems.org/gems/retcon
+  - LLM summary: https://lwm-luminx.github.io/retcon/llms.txt
+- [graph_query](https://lwm-luminx.github.io/graph_query/): Graph traversals and Cypher queries (MATCH, WHERE, RETURN) over Active Record associations on PostgreSQL compiled to a single recursive CTE with zero database extensions.
+  - Source: https://github.com/lwm-luminx/graph_query
+  - Package: https://rubygems.org/gems/graph_query
+  - LLM summary: https://lwm-luminx.github.io/graph_query/llms.txt
+- [garage-rag](https://garagerag.app/): Local-first personal Retrieval-Augmented Generation (RAG) pipeline, hybrid full-text/vector knowledge index on PostgreSQL + pgvector, and Model Context Protocol (MCP) 2.0 server with a native macOS app.
+  - Source: https://github.com/lwm-luminx/garage-rag
+  - Mac App Store: https://apps.apple.com/app/id6811306880

@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Love Wins Media Open Source — Rust Crates, Ruby &amp; PostgreSQL Libraries, and Local-First RAG</title>
+  <meta name="description" content="MIT-licensed open-source software and documentation from Love Wins Media: velvet-align (syllable lyric alignment in Rust), diverse_shuffle (Ruby/Rust constrained shuffle), retcon (Active Record VCS history), graph_query (PostgreSQL recursive-CTE Cypher), and Garage RAG.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <link rel="canonical" href="https://lwm-luminx.github.io/">
+  <link rel="sitemap" type="application/xml" href="https://lwm-luminx.github.io/sitemap.xml">
+  <link rel="alternate" type="text/plain" href="https://lwm-luminx.github.io/llms.txt" title="LLM Documentation Summary">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b91c1c'/%3E%3Cpath d='M16 23.8 14.8 22.7C10.5 18.8 7.7 16.3 7.7 13.1c0-2.5 2-4.5 4.5-4.5 1.4 0 2.8.7 3.8 1.8 1-1.1 2.4-1.8 3.8-1.8 2.5 0 4.5 2 4.5 4.5 0 3.2-2.8 5.7-7.1 9.6L16 23.8z' fill='%23fbfaf8'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Love Wins Media Open Source">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Love Wins Media Open Source — Rust Crates, Ruby &amp; PostgreSQL Libraries, and Local-First RAG">
+  <meta property="og:description" content="MIT-licensed open-source libraries and developer documentation from Love Wins Media: velvet-align, diverse_shuffle, retcon, graph_query, and Garage RAG.">
+  <meta property="og:url" content="https://lwm-luminx.github.io/">
+  <meta property="og:image" content="https://lwm-luminx.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Love Wins Media Open Source &amp; Documentation Directory">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Love Wins Media Open Source — Rust Crates, Ruby &amp; PostgreSQL Libraries, and Local-First RAG">
+  <meta name="twitter:description" content="MIT-licensed open-source libraries and developer documentation from Love Wins Media: velvet-align, diverse_shuffle, retcon, graph_query, and Garage RAG.">
+  <meta name="twitter:image" content="https://lwm-luminx.github.io/og.png">
+  <meta name="twitter:image:alt" content="Love Wins Media Open Source &amp; Documentation Directory">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://lwm-luminx.github.io/#org",
+        "name": "Love Wins Media, Inc.",
+        "url": "https://lovewins.media",
+        "sameAs": [
+          "https://github.com/lwm-luminx",
+          "https://audiencekit.com/open-source/",
+          "https://garagerag.app/"
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://lwm-luminx.github.io/#page",
+        "name": "Love Wins Media Open Source & Documentation Hub",
+        "url": "https://lwm-luminx.github.io/",
+        "description": "Directory and documentation index for MIT-licensed open-source libraries and applications published by Love Wins Media, Inc.",
+        "publisher": { "@id": "https://lwm-luminx.github.io/#org" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "velvet-align",
+                "url": "https://lwm-luminx.github.io/velvet-align/",
+                "codeRepository": "https://github.com/lwm-luminx/velvet-align",
+                "downloadUrl": "https://crates.io/crates/velvet-align",
+                "programmingLanguage": ["Rust", "C"],
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "Local syllable-by-syllable lyric forced alignment in Rust using ONNX Runtime (HTDemucs vocal stem separation + wav2vec2 CTC alignment)."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "diverse_shuffle",
+                "url": "https://lwm-luminx.github.io/diverse_shuffle/",
+                "codeRepository": "https://github.com/lwm-luminx/diverse_shuffle",
+                "downloadUrl": "https://rubygems.org/gems/diverse_shuffle",
+                "programmingLanguage": ["Ruby", "Rust"],
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "Deterministic, seeded playlist and item shuffle under hard distance and shared-attribute rules with greedy, MMR, and DPP scoring."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "retcon",
+                "url": "https://lwm-luminx.github.io/retcon/",
+                "codeRepository": "https://github.com/lwm-luminx/retcon",
+                "downloadUrl": "https://rubygems.org/gems/retcon",
+                "programmingLanguage": "Ruby",
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "VCS-style field-level version history, attributed changesets, reviewable proposals, targeted actor reverts, and redaction for Active Record on PostgreSQL."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "graph_query",
+                "url": "https://lwm-luminx.github.io/graph_query/",
+                "codeRepository": "https://github.com/lwm-luminx/graph_query",
+                "downloadUrl": "https://rubygems.org/gems/graph_query",
+                "programmingLanguage": "Ruby",
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "Graph traversals and Cypher queries (MATCH, WHERE, RETURN) for Active Record on PostgreSQL compiled to a single recursive CTE."
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "SoftwareSourceCode",
+                "name": "Garage RAG",
+                "url": "https://garagerag.app/",
+                "codeRepository": "https://github.com/lwm-luminx/garage-rag",
+                "programmingLanguage": ["Rust", "Swift", "SQL"],
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "Local-first personal Retrieval-Augmented Generation (RAG) pipeline, hybrid PostgreSQL + pgvector knowledge index, and MCP 2.0 server."
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <a class="skip-link" id="skip-to-main" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" id="nav-brand" href="./">
+        <span>Love Wins Media</span>
+        <span class="brand-sub">/ open-source</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a id="nav-projects" href="#projects">Projects</a>
+        <a id="nav-docs-index" href="#documentation-index">Docs Index</a>
+        <a id="nav-audiencekit" href="https://audiencekit.com/open-source/">AudienceKit</a>
+        <a id="nav-github" href="https://github.com/lwm-luminx">GitHub</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <p class="hero-kicker">Love Wins Media &middot; MIT Licensed</p>
+        <h1 id="hero-heading">Production components, <em>published in the open.</em></h1>
+        <p class="hero-lede">
+          Libraries, Active Record &amp; PostgreSQL engines, on-device audio alignment tools, and local-first RAG infrastructure extracted from <a id="hero-audiencekit-link" href="https://audiencekit.com/">AudienceKit</a> and <a id="hero-garage-link" href="https://garagerag.app/">Garage RAG</a>. Every project here ships under the permissive MIT License with full technical documentation.
+        </p>
+        <div class="hero-meta">
+          <span><strong>5</strong> MIT-licensed repositories</span>
+          <span><strong>Rust, Ruby &amp; Swift</strong> runtimes</span>
+          <span>Published on <strong>crates.io, RubyGems &amp; Mac App Store</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" aria-label="Open-source projects">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-group" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="filter-btn" id="filter-all" data-filter="all" aria-pressed="true">All (5)</button>
+            <button type="button" class="filter-btn" id="filter-rust" data-filter="rust" aria-pressed="false">Rust</button>
+            <button type="button" class="filter-btn" id="filter-ruby" data-filter="ruby" aria-pressed="false">Ruby &amp; Active Record</button>
+            <button type="button" class="filter-btn" id="filter-postgres" data-filter="postgres" aria-pressed="false">PostgreSQL</button>
+            <button type="button" class="filter-btn" id="filter-ai" data-filter="ai" aria-pressed="false">Audio, RAG &amp; MCP</button>
+          </div>
+          <div class="search-wrap">
+            <input type="search" class="search-input" id="project-search" placeholder="Filter by keyword (e.g. Cypher, ONNX)…" aria-label="Filter projects by keyword">
+          </div>
+        </div>
+
+        <div class="project-list" id="project-list">
+          <article class="project-card" id="card-velvet-align" data-tags="rust ai">
+            <div class="card-top">
+              <span class="card-stack">Rust CLI &amp; Library &middot; ONNX Runtime &middot; C FFI</span>
+              <span class="card-license">MIT License</span>
+            </div>
+            <h2><a id="title-link-velvet-align" href="https://lwm-luminx.github.io/velvet-align/">velvet-align</a></h2>
+            <p class="card-summary">Local syllable-by-syllable lyric forced alignment from audio you own, running entirely on CPU.</p>
+            <p class="card-detail">
+              Separates the vocal stem with HTDemucs, computes 20 ms character posteriors with a robust wav2vec2 model in ONNX Runtime, aligns licensed lyrics via CTC, and splits words into timed syllables with per-line mismatch and drift confidence flags. Runs as a CLI, background agent, Rust crate, or C library with zero cloud calls.
+            </p>
+            <div class="card-bottom">
+              <div class="install-box">
+                <code>cargo install velvet-align</code>
+                <button type="button" class="copy-btn" id="copy-velvet-align" data-copy="cargo install velvet-align">Copy</button>
+              </div>
+              <div class="card-links">
+                <a id="docs-velvet-align" href="https://lwm-luminx.github.io/velvet-align/">Documentation</a>
+                <a id="docsrs-velvet-align" href="https://docs.rs/velvet-align">docs.rs</a>
+                <a id="crates-velvet-align" href="https://crates.io/crates/velvet-align">crates.io</a>
+                <a id="repo-velvet-align" href="https://github.com/lwm-luminx/velvet-align">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="card-diverse-shuffle" data-tags="ruby rust ai">
+            <div class="card-top">
+              <span class="card-stack">Ruby Gem &middot; Native Rust Engine (rb_sys)</span>
+              <span class="card-license">MIT License</span>
+            </div>
+            <h2><a id="title-link-diverse-shuffle" href="https://lwm-luminx.github.io/diverse_shuffle/">diverse_shuffle</a></h2>
+            <p class="card-summary">Deterministic, seeded playlist and item shuffle where neighbouring items aren&rsquo;t too alike.</p>
+            <p class="card-detail">
+              Places items under hard minimum-distance rules (such as vector cosine distances) and shared-attribute spacing windows (voice, artist, era, show), paired with greedy, Maximal Marginal Relevance (MMR), or Determinantal Point Process (DPP) diversity scoring. Loosens constraints step by step rather than stalling, with bit-identical output across the precompiled Rust engine and pure-Ruby fallback.
+            </p>
+            <div class="card-bottom">
+              <div class="install-box">
+                <code>gem 'diverse_shuffle'</code>
+                <button type="button" class="copy-btn" id="copy-diverse-shuffle" data-copy="gem 'diverse_shuffle'">Copy</button>
+              </div>
+              <div class="card-links">
+                <a id="docs-diverse-shuffle" href="https://lwm-luminx.github.io/diverse_shuffle/">Documentation</a>
+                <a id="rubygems-diverse-shuffle" href="https://rubygems.org/gems/diverse_shuffle">RubyGems</a>
+                <a id="repo-diverse-shuffle" href="https://github.com/lwm-luminx/diverse_shuffle">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="card-retcon" data-tags="ruby postgres">
+            <div class="card-top">
+              <span class="card-stack">Ruby Gem &middot; Active Record &middot; PostgreSQL</span>
+              <span class="card-license">MIT License</span>
+            </div>
+            <h2><a id="title-link-retcon" href="https://lwm-luminx.github.io/retcon/">retcon</a></h2>
+            <p class="card-summary">VCS-style field-level version history, reviewable proposals, targeted actor reverts, and redaction for Active Record.</p>
+            <p class="card-detail">
+              Stores immutable field-level versions in per-table PostgreSQL history tables while keeping live tables as a fast transactional projection. Supports attributed changesets, pull-request-style proposals with conflict detection, tombstones instead of destructive deletes, reverting one bad actor&rsquo;s edits while keeping later good work intact, and privacy redaction.
+            </p>
+            <div class="card-bottom">
+              <div class="install-box">
+                <code>gem 'retcon'</code>
+                <button type="button" class="copy-btn" id="copy-retcon" data-copy="gem 'retcon'">Copy</button>
+              </div>
+              <div class="card-links">
+                <a id="docs-retcon" href="https://lwm-luminx.github.io/retcon/">Documentation</a>
+                <a id="rubygems-retcon" href="https://rubygems.org/gems/retcon">RubyGems</a>
+                <a id="repo-retcon" href="https://github.com/lwm-luminx/retcon">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="card-graph-query" data-tags="ruby postgres">
+            <div class="card-top">
+              <span class="card-stack">Ruby Gem &middot; Active Record &middot; PostgreSQL Recursive CTEs</span>
+              <span class="card-license">MIT License</span>
+            </div>
+            <h2><a id="title-link-graph-query" href="https://lwm-luminx.github.io/graph_query/">graph_query</a></h2>
+            <p class="card-summary">Graph traversals and Cypher queries over Active Record models on standard PostgreSQL — zero extensions required.</p>
+            <p class="card-detail">
+              Declare directed or bidirectional edges from existing Active Record associations, join tables, or SQL expressions, then walk fixed or variable-length hops via fluent Ruby chains, patterns, or Cypher (<code>MATCH</code>, <code>WHERE</code>, <code>RETURN</code>). Every traversal compiles to a single PostgreSQL recursive CTE returning composable Active Record relations on Heroku, RDS, Supabase, or local Postgres.
+            </p>
+            <div class="card-bottom">
+              <div class="install-box">
+                <code>gem 'graph_query'</code>
+                <button type="button" class="copy-btn" id="copy-graph-query" data-copy="gem 'graph_query'">Copy</button>
+              </div>
+              <div class="card-links">
+                <a id="docs-graph-query" href="https://lwm-luminx.github.io/graph_query/">Documentation</a>
+                <a id="rubygems-graph-query" href="https://rubygems.org/gems/graph_query">RubyGems</a>
+                <a id="repo-graph-query" href="https://github.com/lwm-luminx/graph_query">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="card-garage-rag" data-tags="rust postgres ai">
+            <div class="card-top">
+              <span class="card-stack">Rust &middot; SwiftUI &middot; PostgreSQL + pgvector &middot; MCP 2.0</span>
+              <span class="card-license">MIT License</span>
+            </div>
+            <h2><a id="title-link-garage-rag" href="https://garagerag.app/">garage-rag</a></h2>
+            <p class="card-summary">Local-first personal Retrieval-Augmented Generation (RAG) pipeline, hybrid knowledge index, and Model Context Protocol server.</p>
+            <p class="card-detail">
+              Indexes documents, PDFs, Office files, OCR images, mail, messages, and Git repositories into an embedded PostgreSQL + pgvector database with authorship provenance, Reciprocal Rank Fusion (RRF) hybrid full-text/vector retrieval, local llama.cpp &amp; CoreML embeddings, and an MCP 2.0 server for Claude, ChatGPT, Gemini, and coding agents.
+            </p>
+            <div class="card-bottom">
+              <div class="install-box">
+                <code>git clone https://github.com/lwm-luminx/garage-rag.git</code>
+                <button type="button" class="copy-btn" id="copy-garage-rag" data-copy="git clone https://github.com/lwm-luminx/garage-rag.git">Copy</button>
+              </div>
+              <div class="card-links">
+                <a id="site-garage-rag" href="https://garagerag.app/">garagerag.app</a>
+                <a id="appstore-garage-rag" href="https://apps.apple.com/app/id6811306880">Mac App Store</a>
+                <a id="repo-garage-rag" href="https://github.com/lwm-luminx/garage-rag">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>No projects matched that filter. Try clearing the search box or choosing &ldquo;All&rdquo;.</p>
+      </div>
+    </section>
+
+    <section class="index-section" id="documentation-index" aria-labelledby="docs-index-heading">
+      <div class="container index-grid">
+        <div>
+          <h2 id="docs-index-heading">Documentation &amp; Machine-Readable Index</h2>
+          <p>
+            Every documentation site under <code>lwm-luminx.github.io</code> publishes an XML sitemap, Open Graph &amp; Schema.org <code>SoftwareSourceCode</code> structured data, and an <code>llms.txt</code> summary for search engines and AI coding assistants.
+          </p>
+          <ul class="doc-links-list">
+            <li>
+              <a id="idx-velvet-align" href="https://lwm-luminx.github.io/velvet-align/"><code>velvet-align</code> Guide</a>
+              <span class="doc-meta-links"><a href="https://lwm-luminx.github.io/velvet-align/llms.txt">llms.txt</a> &middot; <a href="https://lwm-luminx.github.io/velvet-align/sitemap.xml">sitemap</a></span>
+            </li>
+            <li>
+              <a id="idx-diverse-shuffle" href="https://lwm-luminx.github.io/diverse_shuffle/"><code>diverse_shuffle</code> Guide</a>
+              <span class="doc-meta-links"><a href="https://lwm-luminx.github.io/diverse_shuffle/llms.txt">llms.txt</a> &middot; <a href="https://lwm-luminx.github.io/diverse_shuffle/sitemap.xml">sitemap</a></span>
+            </li>
+            <li>
+              <a id="idx-retcon" href="https://lwm-luminx.github.io/retcon/"><code>retcon</code> Guide</a>
+              <span class="doc-meta-links"><a href="https://lwm-luminx.github.io/retcon/llms.txt">llms.txt</a> &middot; <a href="https://lwm-luminx.github.io/retcon/sitemap.xml">sitemap</a></span>
+            </li>
+            <li>
+              <a id="idx-graph-query" href="https://lwm-luminx.github.io/graph_query/"><code>graph_query</code> Guide</a>
+              <span class="doc-meta-links"><a href="https://lwm-luminx.github.io/graph_query/llms.txt">llms.txt</a> &middot; <a href="https://lwm-luminx.github.io/graph_query/sitemap.xml">sitemap</a></span>
+            </li>
+            <li>
+              <a id="idx-garage-rag" href="https://garagerag.app/"><code>garage-rag</code> Website &amp; Docs</a>
+              <span class="doc-meta-links"><a href="https://garagerag.app/sitemap.xml">sitemap</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Building on AudienceKit?</h2>
+          <p>
+            Only components licensed under an OSI-approved open-source license (MIT) are listed in this directory. Our client and server SDKs for hosted AudienceKit apps are source-available on GitHub under the AudienceKit SDK License.
+          </p>
+          <p>
+            Explore the full platform guides, Swift &amp; Kotlin SDK references, and GraphQL / StaffQL schemas at <a id="sdk-dev-docs" href="https://developer.audiencekit.com/">developer.audiencekit.com</a>, or visit <a id="sdk-ak-oss" href="https://audiencekit.com/open-source/">audiencekit.com/open-source</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 <a id="footer-lwm" href="https://lovewins.media">Love Wins Media, Inc.</a> &middot; Open-source projects licensed under MIT.</div>
+      <div class="footer-links">
+        <a id="footer-github" href="https://github.com/lwm-luminx">GitHub (@lwm-luminx)</a>
+        <a id="footer-audiencekit" href="https://audiencekit.com/open-source/">AudienceKit Open Source</a>
+        <a id="footer-garagerag" href="https://garagerag.app/">Garage RAG</a>
+        <a id="footer-llms" href="llms.txt">llms.txt</a>
+        <a id="footer-sitemap" href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      const savedTheme = localStorage.getItem('lwm-oss-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        root.setAttribute('data-theme', savedTheme);
+      }
+      themeBtn.addEventListener('click', function () {
+        const current = root.getAttribute('data-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const isDark = current ? current === 'dark' : prefersDark;
+        const next = isDark ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem('lwm-oss-theme', next);
+      });
+
+      const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+      const searchInput = document.getElementById('project-search');
+      const cards = Array.from(document.querySelectorAll('.project-card'));
+      const emptyState = document.getElementById('empty-state');
+      let activeTag = 'all';
+
+      function applyFilters() {
+        const q = searchInput.value.toLowerCase().trim();
+        let visible = 0;
+        cards.forEach(function (card) {
+          const tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+          const tagOk = activeTag === 'all' || tags.includes(activeTag);
+          const textOk = !q || card.textContent.toLowerCase().includes(q);
+          const show = tagOk && textOk;
+          card.hidden = !show;
+          if (show) visible += 1;
+        });
+        emptyState.hidden = visible > 0;
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeTag = btn.getAttribute('data-filter') || 'all';
+          filterBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const text = btn.getAttribute('data-copy');
+          if (!text || !navigator.clipboard) return;
+          navigator.clipboard.writeText(text).then(function () {
+            btn.textContent = 'Copied';
+            btn.setAttribute('data-copied', 'true');
+            setTimeout(function () {
+              btn.textContent = 'Copy';
+              btn.removeAttribute('data-copied');
+            }, 1600);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
