@@ -5,6 +5,7 @@
 - Open-source directory: https://lwm-luminx.github.io/
 - GitHub organization: https://github.com/lwm-luminx
 - AudienceKit open-source page: https://audiencekit.com/open-source/
+- AudienceKit wiki and editorial process: https://audiencekit.com/wiki/site-info/
 
 ## MIT Open-Source Projects
 

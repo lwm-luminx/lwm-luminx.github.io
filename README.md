@@ -11,3 +11,8 @@ Source for **<https://lwm-luminx.github.io/>**, the open-source directory and ro
 ## License
 
 MIT License — Copyright (c) 2026 Love Wins Media, Inc.
+
+## AudienceKit wiki
+
+[Read the wiki](https://audiencekit.com/wiki/) or [propose an edit](CONTRIBUTING.md).
+The public files in [wiki/](wiki/) supply shared articles to AudienceKit.
